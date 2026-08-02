@@ -1,4 +1,7 @@
 {
   "image": "mcr.microsoft.com/devcontainers/universal:2",
-  "features": {}
+  "features": {},
+  "workspaceMount": "source=${localWorkspaceFolder},target=/tmp/workspaces/${localWorkspaceFolderBasename},type=bind,consistency=cached",
+  "workspaceFolder": "/tmp/workspaces/${localWorkspaceFolderBasename}",
+  "postStartCommand": "sudo mkdir -p /tmp/workspaces && sudo mount --bind /tmp/workspaces /workspaces || true"
 }
