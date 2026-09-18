@@ -1,6 +1,5 @@
 {
   "image": "mcr.microsoft.com/devcontainers/universal:2",
   "features": {},
-  "workspaceMount": "source=${localWorkspaceFolder},target=/tmp/workspaces/${localWorkspaceFolderBasename},type=bind,consistency=cached",
-  "workspaceFolder": "/tmp/workspaces/${localWorkspaceFolderBasename}",
+  
 
